@@ -1,0 +1,296 @@
+{
+  "date": "2026-12-04",
+  "hsi": 22272.52,
+  "summary": {
+    "total_bull": 6009,
+    "total_bear": 7517,
+    "bull_pct": 44.4,
+    "bull_500": 2837,
+    "bear_500": 538,
+    "bull_1000": 4693,
+    "bear_1000": 2579
+  },
+  "distribution": [
+    {
+      "type": "bull",
+      "strike": 20349.5,
+      "low": 20300,
+      "high": 20399,
+      "volume": 102
+    },
+    {
+      "type": "bull",
+      "strike": 20449.5,
+      "low": 20400,
+      "high": 20499,
+      "volume": 46
+    },
+    {
+      "type": "bull",
+      "strike": 20549.5,
+      "low": 20500,
+      "high": 20599,
+      "volume": 26
+    },
+    {
+      "type": "bull",
+      "strike": 20649.5,
+      "low": 20600,
+      "high": 20699,
+      "volume": 65
+    },
+    {
+      "type": "bull",
+      "strike": 20749.5,
+      "low": 20700,
+      "high": 20799,
+      "volume": 48
+    },
+    {
+      "type": "bull",
+      "strike": 20849.5,
+      "low": 20800,
+      "high": 20899,
+      "volume": 37
+    },
+    {
+      "type": "bull",
+      "strike": 20949.5,
+      "low": 20900,
+      "high": 20999,
+      "volume": 32
+    },
+    {
+      "type": "bull",
+      "strike": 21049.5,
+      "low": 21000,
+      "high": 21099,
+      "volume": 153
+    },
+    {
+      "type": "bull",
+      "strike": 21149.5,
+      "low": 21100,
+      "high": 21199,
+      "volume": 31
+    },
+    {
+      "type": "bull",
+      "strike": 21249.5,
+      "low": 21200,
+      "high": 21299,
+      "volume": 85
+    },
+    {
+      "type": "bull",
+      "strike": 21349.5,
+      "low": 21300,
+      "high": 21399,
+      "volume": 196
+    },
+    {
+      "type": "bull",
+      "strike": 21449.5,
+      "low": 21400,
+      "high": 21499,
+      "volume": 253
+    },
+    {
+      "type": "bull",
+      "strike": 21549.5,
+      "low": 21500,
+      "high": 21599,
+      "volume": 613
+    },
+    {
+      "type": "bull",
+      "strike": 21649.5,
+      "low": 21600,
+      "high": 21699,
+      "volume": 402
+    },
+    {
+      "type": "bull",
+      "strike": 21749.5,
+      "low": 21700,
+      "high": 21799,
+      "volume": 504
+    },
+    {
+      "type": "bull",
+      "strike": 21849.5,
+      "low": 21800,
+      "high": 21899,
+      "volume": 898
+    },
+    {
+      "type": "bull",
+      "strike": 21949.5,
+      "low": 21900,
+      "high": 21999,
+      "volume": 532
+    },
+    {
+      "type": "bull",
+      "strike": 22049.5,
+      "low": 22000,
+      "high": 22099,
+      "volume": 458
+    },
+    {
+      "type": "bull",
+      "strike": 22149.5,
+      "low": 22100,
+      "high": 22199,
+      "volume": 570
+    },
+    {
+      "type": "bull",
+      "strike": 22249.5,
+      "low": 22200,
+      "high": 22299,
+      "volume": 334
+    },
+    {
+      "type": "bear",
+      "strike": 22749.5,
+      "low": 22700,
+      "high": 22799,
+      "volume": 734
+    },
+    {
+      "type": "bear",
+      "strike": 22849.5,
+      "low": 22800,
+      "high": 22899,
+      "volume": 472
+    },
+    {
+      "type": "bear",
+      "strike": 22949.5,
+      "low": 22900,
+      "high": 22999,
+      "volume": 396
+    },
+    {
+      "type": "bear",
+      "strike": 23049.5,
+      "low": 23000,
+      "high": 23099,
+      "volume": 428
+    },
+    {
+      "type": "bear",
+      "strike": 23149.5,
+      "low": 23100,
+      "high": 23199,
+      "volume": 309
+    },
+    {
+      "type": "bear",
+      "strike": 23249.5,
+      "low": 23200,
+      "high": 23299,
+      "volume": 328
+    },
+    {
+      "type": "bear",
+      "strike": 23349.5,
+      "low": 23300,
+      "high": 23399,
+      "volume": 69
+    },
+    {
+      "type": "bear",
+      "strike": 23449.5,
+      "low": 23400,
+      "high": 23499,
+      "volume": 89
+    },
+    {
+      "type": "bear",
+      "strike": 23549.5,
+      "low": 23500,
+      "high": 23599,
+      "volume": 216
+    },
+    {
+      "type": "bear",
+      "strike": 23649.5,
+      "low": 23600,
+      "high": 23699,
+      "volume": 325
+    },
+    {
+      "type": "bear",
+      "strike": 23749.5,
+      "low": 23700,
+      "high": 23799,
+      "volume": 75
+    },
+    {
+      "type": "bear",
+      "strike": 23849.5,
+      "low": 23800,
+      "high": 23899,
+      "volume": 40
+    },
+    {
+      "type": "bear",
+      "strike": 23949.5,
+      "low": 23900,
+      "high": 23999,
+      "volume": 14
+    },
+    {
+      "type": "bear",
+      "strike": 24049.5,
+      "low": 24000,
+      "high": 24099,
+      "volume": 92
+    },
+    {
+      "type": "bear",
+      "strike": 24149.5,
+      "low": 24100,
+      "high": 24199,
+      "volume": 10
+    },
+    {
+      "type": "bear",
+      "strike": 24249.5,
+      "low": 24200,
+      "high": 24299,
+      "volume": 10
+    },
+    {
+      "type": "bear",
+      "strike": 24349.5,
+      "low": 24300,
+      "high": 24399,
+      "volume": 19
+    },
+    {
+      "type": "bear",
+      "strike": 24449.5,
+      "low": 24400,
+      "high": 24499,
+      "volume": 173
+    },
+    {
+      "type": "bear",
+      "strike": 24549.5,
+      "low": 24500,
+      "high": 24599,
+      "volume": 42
+    },
+    {
+      "type": "bear",
+      "strike": 24649.5,
+      "low": 24600,
+      "high": 24699,
+      "volume": 65
+    }
+  ],
+  "_source": "法兴"
+}
