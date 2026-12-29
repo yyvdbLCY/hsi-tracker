@@ -2,13 +2,13 @@
   "date": "2026-12-29",
   "hsi": 22496.09,
   "summary": {
-    "total_bull": 4668,
-    "total_bear": 7135,
-    "bull_pct": 39.5,
-    "bull_500": 1125,
-    "bear_500": 1209,
-    "bull_1000": 2386,
-    "bear_1000": 2861
+    "total_bull": 5473,
+    "total_bear": 8083,
+    "bull_pct": 40.4,
+    "bull_500": 1309,
+    "bear_500": 1290,
+    "bull_1000": 2892,
+    "bear_1000": 3011
   },
   "distribution": [
     {
@@ -16,7 +16,7 @@
       "strike": 20549.5,
       "low": 20500,
       "high": 20599,
-      "volume": 29
+      "volume": 40
     },
     {
       "type": "bull",
@@ -37,7 +37,7 @@
       "strike": 20849.5,
       "low": 20800,
       "high": 20899,
-      "volume": 33
+      "volume": 35
     },
     {
       "type": "bull",
@@ -51,91 +51,91 @@
       "strike": 21049.5,
       "low": 21000,
       "high": 21099,
-      "volume": 163
+      "volume": 189
     },
     {
       "type": "bull",
       "strike": 21149.5,
       "low": 21100,
       "high": 21199,
-      "volume": 45
+      "volume": 139
     },
     {
       "type": "bull",
       "strike": 21249.5,
       "low": 21200,
       "high": 21299,
-      "volume": 226
+      "volume": 327
     },
     {
       "type": "bull",
       "strike": 21349.5,
       "low": 21300,
       "high": 21399,
-      "volume": 364
+      "volume": 365
     },
     {
       "type": "bull",
       "strike": 21449.5,
       "low": 21400,
       "high": 21499,
-      "volume": 427
+      "volume": 472
     },
     {
       "type": "bull",
       "strike": 21549.5,
       "low": 21500,
       "high": 21599,
-      "volume": 374
+      "volume": 485
     },
     {
       "type": "bull",
       "strike": 21649.5,
       "low": 21600,
       "high": 21699,
-      "volume": 301
+      "volume": 356
     },
     {
       "type": "bull",
       "strike": 21749.5,
       "low": 21700,
       "high": 21799,
-      "volume": 215
+      "volume": 298
     },
     {
       "type": "bull",
       "strike": 21849.5,
       "low": 21800,
       "high": 21899,
-      "volume": 185
+      "volume": 196
     },
     {
       "type": "bull",
       "strike": 21949.5,
       "low": 21900,
       "high": 21999,
-      "volume": 179
+      "volume": 241
     },
     {
       "type": "bull",
       "strike": 22049.5,
       "low": 22000,
       "high": 22099,
-      "volume": 480
+      "volume": 541
     },
     {
       "type": "bull",
       "strike": 22149.5,
       "low": 22100,
       "high": 22199,
-      "volume": 96
+      "volume": 107
     },
     {
       "type": "bull",
       "strike": 22249.5,
       "low": 22200,
       "high": 22299,
-      "volume": 419
+      "volume": 478
     },
     {
       "type": "bull",
@@ -149,7 +149,7 @@
       "strike": 22449.5,
       "low": 22400,
       "high": 22499,
-      "volume": 59
+      "volume": 112
     },
     {
       "type": "bear",
@@ -170,42 +170,42 @@
       "strike": 22849.5,
       "low": 22800,
       "high": 22899,
-      "volume": 224
+      "volume": 248
     },
     {
       "type": "bear",
       "strike": 22949.5,
       "low": 22900,
       "high": 22999,
-      "volume": 604
+      "volume": 662
     },
     {
       "type": "bear",
       "strike": 23049.5,
       "low": 23000,
       "high": 23099,
-      "volume": 587
+      "volume": 615
     },
     {
       "type": "bear",
       "strike": 23149.5,
       "low": 23100,
       "high": 23199,
-      "volume": 413
+      "volume": 423
     },
     {
       "type": "bear",
       "strike": 23249.5,
       "low": 23200,
       "high": 23299,
-      "volume": 364
+      "volume": 390
     },
     {
       "type": "bear",
       "strike": 23349.5,
       "low": 23300,
       "high": 23399,
-      "volume": 120
+      "volume": 124
     },
     {
       "type": "bear",
@@ -219,21 +219,21 @@
       "strike": 23549.5,
       "low": 23500,
       "high": 23599,
-      "volume": 232
+      "volume": 245
     },
     {
       "type": "bear",
       "strike": 23649.5,
       "low": 23600,
       "high": 23699,
-      "volume": 458
+      "volume": 469
     },
     {
       "type": "bear",
       "strike": 23749.5,
       "low": 23700,
       "high": 23799,
-      "volume": 35
+      "volume": 40
     },
     {
       "type": "bear",
@@ -247,14 +247,14 @@
       "strike": 23949.5,
       "low": 23900,
       "high": 23999,
-      "volume": 32
+      "volume": 37
     },
     {
       "type": "bear",
       "strike": 24049.5,
       "low": 24000,
       "high": 24099,
-      "volume": 68
+      "volume": 78
     },
     {
       "type": "bear",
@@ -268,21 +268,21 @@
       "strike": 24249.5,
       "low": 24200,
       "high": 24299,
-      "volume": 9
+      "volume": 12
     },
     {
       "type": "bear",
       "strike": 24349.5,
       "low": 24300,
       "high": 24399,
-      "volume": 18
+      "volume": 29
     },
     {
       "type": "bear",
       "strike": 24449.5,
       "low": 24400,
       "high": 24499,
-      "volume": 105
+      "volume": 153
     },
     {
       "type": "bear",
